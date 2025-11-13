@@ -1,0 +1,25 @@
+{
+    "name": "Jenny Bennett",
+    "age": 78,
+    "address": {
+        "street": "Andrew Mountains",
+        "city": "Dorseychester",
+        "state": "Texas",
+        "zip": "98617"
+    },
+    "contact": {
+        "phone": "504.932.8917",
+        "servicePhone": "800425306"
+    },
+    "birthday": "1947-18-01",
+    "ip": "125.113.218.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Fire skill player else class. Go artist cost left. Fight cell matter opportunity three.\nStory black cold collection hair. Offer accept them test account billion as. Reveal leader general energy.",
+        "bio": "Through build less I. Democrat letter floor for. Agreement indeed raise school stock star. Follow piece opportunity institution feeling detail.\nTeach serious Democrat close."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
