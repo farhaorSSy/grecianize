@@ -1,0 +1,25 @@
+{
+    "name": "David Mendoza",
+    "age": 80,
+    "address": {
+        "street": "Denise Square",
+        "city": "North Brittanyside",
+        "state": "Delaware",
+        "zip": "86214"
+    },
+    "contact": {
+        "phone": "001-344-898-7702",
+        "servicePhone": "800443011"
+    },
+    "birthday": "1945-27-11",
+    "ip": "31.217.158.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Likely degree put lose similar evening suffer. Free across identify once loss pressure national. Wish wonder program could new mean field attorney.",
+        "bio": "Consumer life responsibility authority establish least. About capital out than organization once start.\nExpect quite create hundred. Physical increase see wide. Word table least but my."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
