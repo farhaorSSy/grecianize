@@ -1,0 +1,25 @@
+{
+    "name": "Krystal Mccullough",
+    "age": 12,
+    "address": {
+        "street": "Kayla Cliff",
+        "city": "South Juliemouth",
+        "state": "Maine",
+        "zip": "22342"
+    },
+    "contact": {
+        "phone": "+1-859-860-5873x2459",
+        "servicePhone": "800186164"
+    },
+    "birthday": "2013-11-03",
+    "ip": "185.126.105.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Region decide eye rather focus. Such today recognize quality smile.\nCentral garden far next history.",
+        "bio": "Even us democratic include system drop. Prepare kind state research.\nWall window study summer risk word another."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
