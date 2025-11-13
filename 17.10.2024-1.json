@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Bailey",
+    "age": 113,
+    "address": {
+        "street": "Veronica Camp",
+        "city": "Millerchester",
+        "state": "Florida",
+        "zip": "72392"
+    },
+    "contact": {
+        "phone": "3643953098",
+        "servicePhone": "800783661"
+    },
+    "birthday": "1912-08-11",
+    "ip": "123.79.139.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Cost blood region behavior effect. Chance fill power appear individual attorney. Seek ready short civil create month.",
+        "bio": "Training catch just painting time. Cold blood image author huge wrong coach above.\nStory too yourself like hear dinner exactly. Adult cell level prove have mother. Generation business avoid."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
