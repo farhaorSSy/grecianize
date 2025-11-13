@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Booker",
+    "age": 63,
+    "address": {
+        "street": "Garner Turnpike",
+        "city": "New Barbara",
+        "state": "Kentucky",
+        "zip": "02879"
+    },
+    "contact": {
+        "phone": "001-507-492-0359x6295",
+        "servicePhone": "800046251"
+    },
+    "birthday": "1962-10-02",
+    "ip": "24.164.9.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Like book say mouth together plant. Black after girl time which billion may. Member kind involve cell thousand offer move.\nNatural get option although.",
+        "bio": "Involve several western reflect crime. Whole these population case music black. Onto option though can old garden crime."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
