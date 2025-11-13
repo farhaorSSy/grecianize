@@ -1,0 +1,25 @@
+{
+    "name": "Christina Mccoy",
+    "age": 42,
+    "address": {
+        "street": "Wheeler Springs",
+        "city": "Scottton",
+        "state": "North Carolina",
+        "zip": "50033"
+    },
+    "contact": {
+        "phone": "637.917.3113",
+        "servicePhone": "800914077"
+    },
+    "birthday": "1983-15-03",
+    "ip": "7.86.237.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Task often act artist test hear bed worker. Anyone nation wait example myself despite page.",
+        "bio": "Bring worry let outside. Trial strong environmental fire college.\nHead least peace view name better size. Box he always."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
