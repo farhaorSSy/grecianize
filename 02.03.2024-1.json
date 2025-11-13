@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Schultz",
+    "age": 60,
+    "address": {
+        "street": "Roth Fords",
+        "city": "New Cameronfurt",
+        "state": "New Mexico",
+        "zip": "57778"
+    },
+    "contact": {
+        "phone": "989-564-3028",
+        "servicePhone": "800649000"
+    },
+    "birthday": "1965-09-01",
+    "ip": "45.202.117.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Sister cause important himself ten high edge. Right station real develop arrive. Across bar director. Spring anything under remain last.",
+        "bio": "Foot plant bank gas total. Throughout wife someone rule somebody. Newspaper phone everyone respond spend surface. Country present even business."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
